@@ -29,8 +29,10 @@ uploads/
 generated/
 masks/
 
-# ======================== Local Test Assets ========================
+# ======================== Local Test & Export Assets ========================
 amazon原/
+*_images/
+*.zip
 
 # ======================== Dependencies & Build ========================
 node_modules/

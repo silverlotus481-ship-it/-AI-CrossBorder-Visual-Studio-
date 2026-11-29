@@ -57,52 +57,52 @@ export function ShotPlannerBar({
     prompt: string;
   }> = [
     {
+      label: '🔥 BEFORE / AFTER 凌乱变整洁',
+      title: '卖点图 · BEFORE / AFTER 空间蜕变对比',
+      category: 'selling_point',
+      aspectRatio: '1:1',
+      prompt:
+        'High-converting Amazon 50/50 side-by-side transformation graphic: LEFT cool desaturated chaotic messy space ("BEFORE: Cluttered & Disorganized" red badge) vs RIGHT bright sunlit spotless organized setup featuring this exact product ("AFTER: Neat & Effortless" emerald green badge). Keep exact product geometry and finish from the reference photo.',
+    },
+    {
       label: '⚔️ OURS vs OTHERS 痛点对比',
-      title: '卖点图 · OURS vs OTHERS 防水耐用对比',
+      title: '卖点图 · OURS vs OTHERS 品质耐用对比',
       category: 'selling_point',
       aspectRatio: '1:1',
       prompt:
-        'High-converting Amazon 50/50 side-by-side comparison infographic: LEFT orange-framed "OURS" card with green checkmarks (✓ WATERPROOF + PAINTED FINISH, Easy to Clean) showing overhead close-up of our exact product with water beading cleanly while wiped dry; RIGHT gray-framed "OTHERS" card with red X marks (✗ NOT WATERPROOF, Warps & Peels) showing an inferior competitor cabinet damaged by water.',
+        'High-converting Amazon 50/50 side-by-side comparison infographic: LEFT teal-green "OURS" card with green checkmarks (✓ Waterproof/Rustproof, Heavy-Duty & Stable) showing close-up of our exact product; RIGHT muted gray "OTHERS" card with red X marks (✗ Wobbly / Easily Damaged) showing an inferior generic competitor failing.',
     },
     {
-      label: '📐 45° 极端俯拍内部特写',
-      title: '场景图 · 45° 极端近景俯拍拉开抽屉实拍',
-      category: 'scene',
-      aspectRatio: '1:1',
-      prompt:
-        'Extreme 45-degree high-angle close-up photograph looking steeply down at two pulled-open top drawers of this exact product (cropped tightly — DO NOT show the full cabinet!). Neatly organized tableware, cutlery tray, and canisters inside, bright crisp high-key natural daylight, ZERO text or icons.',
-    },
-    {
-      label: '🔎 圆形放大镜 + 引线拆解',
-      title: '卖点图 · 圆形放大镜 + 水平引线结构拆解',
+      label: '🔎 深蓝杂志风 · 圆形放大拆解',
+      title: '卖点图 · 深蓝杂志风圆形微距结构拆解',
       category: 'selling_point',
-      aspectRatio: '1:1',
+      aspectRatio: '3:4',
       prompt:
-        'Amazon anatomical feature infographic: Left side features a large white-bordered circular macro zoom inset highlighting signature hardware/material craftsmanship; Right side shows the product open and neatly organized; Center has 4 sleek horizontal pill callouts with thin straight pointer lines pointing to exact features. Bright high-key lighting, crisp US English typography.',
+        'Luxury deep midnight-navy editorial anatomy infographic for this exact product: product cleanly presented in active/loaded state with 3 crisp circular macro zoom insets and thin champagne-gold leader lines pointing to real craftsmanship details, zero text typos, zero invented parts.',
     },
     {
-      label: '🏠 三空间联排 A+ 拼图',
-      title: 'A+ 横幅 · 餐厅 / 玄关 / 客厅三联多空间拼图',
+      label: '🖤 暗调聚光灯 · 苹果风工艺特写',
+      title: '细节图 · 黑曜炭灰暗调聚光灯工艺特写',
+      category: 'detail',
+      aspectRatio: '1:1',
+      prompt:
+        'Apple/Dyson-style dark obsidian charcoal studio 3-panel macro craftsmanship showcase with sculpted warm rim spotlight zooming strictly into the real visible materials, surface finish, joints, and hardware of the uploaded product, with ultra-thin white leader lines.',
+    },
+    {
+      label: '🏠 三空间撞色联排 A+ 拼图',
+      title: 'A+ 横幅 · 三风格撞色多空间联排拼图',
       category: 'usage',
       aspectRatio: '16:9',
       prompt:
-        'Widescreen 16:9 Amazon A+ 3-panel vertical triptych collage separated by crisp thin white lines showing this exact product styled in THREE totally distinct bright airy rooms: Left "Dining Room", Center "Hallway", Right "Living Room". High-key natural daylight, zero cluttered text.',
+        'Widescreen 16:9 Amazon A+ 3-panel vertical triptych collage separated by crisp thin white lines showing this exact product in THREE totally distinct high-contrast room color palettes suited to its category (e.g., Deep Emerald / Coastal Slate-Blue / Crisp Modern Gray), clean editorial headings, zero clutter.',
     },
     {
-      label: '📦 全开实景 + 8 图标清单',
-      title: 'A+ 横幅 · 全开实景 + 适用物品 8 图标矩阵',
-      category: 'usage',
-      aspectRatio: '16:9',
+      label: '📐 真实参照物比例尺寸图',
+      title: '尺寸图 · 真实日常参照物比例对照',
+      category: 'dimension',
+      aspectRatio: '1:1',
       prompt:
-        'Widescreen 16:9 Amazon A+ banner: Left 52% rounded-corner bright open-door lifestyle photo loaded with real household items; Right 48% clean heading "Versatile Storage" + short subtitle + neat 2x4 grid of 8 minimalist line icons with 1-2 word labels.',
-    },
-    {
-      label: '⚡ 斜切分屏双视角拼图',
-      title: '卖点图 · 斜切分屏双视角结构展示',
-      category: 'selling_point',
-      aspectRatio: '16:9',
-      prompt:
-        'Dynamic diagonal split-screen e-commerce graphic divided by a crisp white diagonal line: Top-Left shows a steep 45-degree overhead close-up of the tabletop and pulled-open drawer; Bottom-Right shows a bright straight-on open-interior view loaded with essentials. Clean minimal pill labels, high-key lighting.',
+        'Clean cool-gray studio real-world scale comparison diagram placing this exact product beside universally recognizable everyday scale anchors (adult height or standard household items) with crisp navy scale lines and exact known dimensions only — ZERO blank underscores.',
     },
   ];
 

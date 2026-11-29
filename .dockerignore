@@ -7,3 +7,5 @@ data
 *.log
 .DS_Store
 amazon原
+*_images
+*.zip
