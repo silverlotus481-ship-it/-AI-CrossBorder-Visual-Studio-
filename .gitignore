@@ -1,0 +1,48 @@
+# ======================== Secrets, Keys & Env ========================
+.env
+.env.*
+!.env.example
+docker-compose.override.yml
+docker-compose.local.yml
+secrets/
+.secrets/
+*.key
+*.pem
+*.p12
+*.pfx
+*.crt
+*.cer
+*.jks
+*.keystore
+*secret*.json
+*credential*.json
+
+# ======================== Local DB & Media Data ========================
+# data/ holds SQLite DB (including saved API keys) and all uploaded/generated product images
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+uploads/
+generated/
+masks/
+
+# ======================== Local Test Assets ========================
+amazon原/
+
+# ======================== Dependencies & Build ========================
+node_modules/
+dist/
+dist-server/
+build/
+.vite/
+
+# ======================== Logs & OS / IDE ========================
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

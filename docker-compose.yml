@@ -1,0 +1,21 @@
+services:
+  visual-studio:
+    build: .
+    container_name: crossborder-visual-studio
+    restart: unless-stopped
+    ports:
+      - "3001:3001"
+    environment:
+      - PORT=3001
+      - DATA_DIR=/app/data
+      # 若 chatgpt2api 部署在同一宿主机 3000 端口，可直接用 host.docker.internal:3000
+      # 若在远程服务器或同一 Docker 网络中，请改为对应 IP / 容器名（也可直接在 Web 页面「API 设置」中动态修改）
+      - CHATGPT2API_BASE_URL=http://host.docker.internal:3000
+      - CHATGPT2API_API_KEY=
+      - CHATGPT2API_IMAGE_MODEL=gpt-image-2.6
+      - CHATGPT2API_TEXT_MODEL=auto
+      - MAX_CONCURRENCY=2
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./data:/app/data
